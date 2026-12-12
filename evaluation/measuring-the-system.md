@@ -59,13 +59,14 @@ The random no-cue points show if a cue causes a start, or if you would start any
 1. At each decision point, the decision rules choose a task as usual.
 2. Plain code then draws a random number. With a 70% chance, the system sends the cue. With a 30% chance, it sends nothing.
 3. The log records the decision point in both cases: the time, the named task, cue or no cue, and your energy report if you gave one.
-4. The learner checks the log for a start or done event for that task within 60 minutes.
+4. After 60 minutes, the system asks about the named task in the same way for cue and no-cue points. The answer records the actual start time, done, or not started.
+5. The learner uses these answers to compare the two groups. A point with no answer is missing data, not a confirmed non-start.
 
 The 70% value is a suggestion, not a value from research. A lower value gives a better comparison but less help. In the HeartSteps study, each of five daily decision points had a 40% chance of an activity suggestion, and the outcome was the step count in the next 60 minutes ([Klasnja et al. 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4732571)).
 
 **Rules for the random draw:**
 
-- Never skip critical repeat-until-done items, such as medication or bills.
+- Never skip critical repeat-until-done items, such as medication or bills. These items always get a cue, so leave them out of the cue compared with no-cue comparison.
 - Never tell yourself in advance which points are no-cue points.
 - Keep the no-cue points in the log. Without them, the comparison is not possible.
 

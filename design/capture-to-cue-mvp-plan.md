@@ -45,7 +45,7 @@ Each day adds one step of the loop, so a working loop exists at the end of each 
 1. **Day 1, capture**: set up the repo, the file layout, and the bot. Text messages go to `inbox.md`.
 2. **Day 2, choose**: the LLM parses inbox items into tasks. The morning brief offers 3 tasks, and you tap one.
 3. **Day 3, cue**: the scheduler sends the start cue with the first physical step and logs your reply.
-4. **Day 4, check**: the bot asks "did you start?" after the timebox and records done, snooze, or not today.
+4. **Day 4, check**: the bot asks "did you start?" after the timebox and records started, snooze, or not today. A second question asks if the task is done. The log keeps started and done as separate events.
 5. **Day 5, use it**: you run it for a full day, fix the bugs, and read the log.
 
 ## Done and measures
