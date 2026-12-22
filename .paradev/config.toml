@@ -1,0 +1,18 @@
+# Docs-only repository: the preview server is the only thing to install or run.
+# Keep the markserv version the same in both commands, so boot uses the npx cache.
+[install]
+run = ["npx --yes markserv@1.21.1 --help"]
+
+[setup]
+run = []
+
+# Serve links to the non-hidden top-level files, not the repository root: markserv
+# would otherwise also serve .env and .git. Restart to pick up a new top-level file.
+[terminals.docs]
+run = 'site="$(mktemp -d)" && ln -s "$PWD"/* "$site"/ && npx --yes markserv@1.21.1 "$site" --port 8642 --address 0.0.0.0 --livereloadport false --browser false'
+default = true
+
+[ports.docs]
+default = 8642
+label = "Docs preview"
+preview = true
